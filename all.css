@@ -1,0 +1,83 @@
+body {
+    font-family: Arial;
+    background: #edf2ff;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 85%;
+    margin: auto;
+    padding: 20px;
+}
+.tabs {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+.tab {
+    padding: 8px 18px;
+    background: #bfc7dd;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+.tab.active {
+    background: #0044ff;
+    color: white;
+}
+.list-item {
+    background: white;
+    padding: 12px;
+    margin: 7px 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#searchBar, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+.details-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+.item-img {
+    width: 250px;
+    display: block;
+    margin: 10px 0;
+}
+.claimBtn {
+    background: #00a108;
+    color: white;
+    padding: 9px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    float: right;
+}
+.admin-section {
+    margin-top: 20px;
+    display: none;
+}
+.admin-card {
+    background: white;
+    padding: 15px;
+    margin: 7px 0;
+    border-radius: 6px;
+    border-left: 4px solid red;
+}
+.adminDelete {
+    float: right;
+    color: red;
+    cursor: pointer;
+}
+.qr-box {
+    border: 1px dashed #0044ff;
+    padding: 10px;
+    margin-top: 15px;
+    width: fit-content;
+}

@@ -1,0 +1,79 @@
+/* ---- Global ---- */
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #1d4ed8;
+}
+
+header h2 {
+    margin-top: -10px;
+    color: #333;
+}
+
+.college-logo {
+    width: 120px;
+    margin-top: 10px;
+}
+
+.description {
+    max-width: 700px;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 17px;
+    color: #444;
+}
+
+/* ---- Option Cards ---- */
+.options {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.option-card {
+    text-decoration: none;
+    background: white;
+    width: 180px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    color: #1d4ed8;
+    font-weight: bold;
+    font-size: 18px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.option-card:hover {
+    background: #1d4ed8;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* ---- Footer ---- */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #666;
+    font-size: 14px;
+}
+collegelogo{
+    height:100px;
+    width:600px;
+}
+
+
+    

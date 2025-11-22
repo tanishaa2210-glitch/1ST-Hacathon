@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Reported Items</title>
+    <link rel="stylesheet" href="all.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>All Reported Items</h2>
+        <p>This page displays all the lost and found items reported on campus.</p>
+
+        <input type="text" placeholder="Search by item or username" id="searchBar">
+
+        <select id="filterLocation">
+            <option value="">Filter by Location</option>
+        </select>
+
+        <select id="filterDate">
+            <option value="">Filter by Date</option>
+        </select>
+
+        <div class="tabs">
+            <button id="lostBtn" class="tab">Lost Items (<span id="lostCount">0</span>)</button>
+            <button id="foundBtn" class="tab">Found Items (<span id="foundCount">0</span>)</button>
+            <button id="adminBtn" class="tab admin">Admin Panel</button>
+        </div>
+
+        <div id="listContainer" class="list-section"></div>
+        <div id="detailsContainer" class="details-section"></div>
+        <div id="adminContainer" class="admin-section"></div>
+    </div>
+
+<script src="all.js"></script>
+</body>
+</html>
+
+            
