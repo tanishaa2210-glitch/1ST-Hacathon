@@ -1,44 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Report Lost Item</title>
+    <title>Lost Item Form</title>
     <link rel="stylesheet" href="lost.css">
 </head>
 
 <body>
-    <div class="container">
-        <h2>Lost Item Report Form</h2>
+
+    <div class="form-container">
+        <h2>Lost Item Report</h2>
+        <p class="subtitle">Please submit the details of the item you have lost.</p>
 
         <form>
+            <label>Item Name</label>
+            <input type="text" placeholder="Enter item name" required>
 
-            <label>Full Name *</label>
-            <input type="text" required>
+            <label>Last Seen Location</label>
+            <input type="text" placeholder="Where did you last see it?" required>
 
-            <label>Student ID *</label>
-            <input type="text" required>
-
-            <label>Contact Number *</label>
-            <input type="tel" required>
-
-            <label>Item Name *</label>
-            <input type="text" required>
-
-            <label>Item Description *</label>
-            <textarea required></textarea>
-
-            <label>Date Lost *</label>
+            <label>Date Lost</label>
             <input type="date" required>
 
-            <label>Lost Venue *</label>
-            <input type="text" required>
+            <label>Description</label>
+            <textarea placeholder="Describe your lost item" required></textarea>
 
-            <label>Upload Image (Optional)</label>
-            <input type="file" accept="image/*">
+            <!-- Upload Picture -->
+            <label>Upload Item Picture (Optional)</label>
+            <input type="file" accept="image/*" class="file-input" id="uploadImage" required>
 
-            <button type="submit" class="submit-btn">Submit</button>
+            <!-- Preview Box -->
+            <div class="preview-box">
+                <img id="previewImage" src="" alt="Preview will appear here">
+            </div>
+
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Contact Number</label>
+            <input type="text" placeholder="Enter your contact number" required>
+
+            <button type="submit" class="btn">Submit Report</button>
         </form>
     </div>
+
+    <!-- IMAGE PREVIEW SCRIPT -->
+    <script>
+        const upload = document.getElementById("uploadImage");
+        const preview = document.getElementById("previewImage");
+
+        upload.addEventListener("change", () => {
+            const file = upload.files[0];
+            if (file) {
+                preview.src = URL.createObjectURL(file);
+                preview.style.display = "block";
+            }
+        });
+    </script>
+
 </body>
 </html>

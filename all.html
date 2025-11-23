@@ -1,40 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>All Reported Items</title>
+    <title>All Items</title>
     <link rel="stylesheet" href="all.css">
 </head>
 
 <body>
-    <div class="container">
-        <h2>All Reported Items</h2>
-        <p>This page displays all the lost and found items reported on campus.</p>
 
-        <input type="text" placeholder="Search by item or username" id="searchBar">
+    <header>
+        <h1>All Items</h1>
+        <h2>Lost & Found Items Portal</h2>
+    </header>
 
-        <select id="filterLocation">
-            <option value="">Filter by Location</option>
-        </select>
-
-        <select id="filterDate">
-            <option value="">Filter by Date</option>
-        </select>
-
-        <div class="tabs">
-            <button id="lostBtn" class="tab">Lost Items (<span id="lostCount">0</span>)</button>
-            <button id="foundBtn" class="tab">Found Items (<span id="foundCount">0</span>)</button>
-            <button id="adminBtn" class="tab admin">Admin Panel</button>
-        </div>
-
-        <div id="listContainer" class="list-section"></div>
-        <div id="detailsContainer" class="details-section"></div>
-        <div id="adminContainer" class="admin-section"></div>
+    <!-- FILTER BUTTONS -->
+    <div class="button-container">
+        <button id="showLost" class="filter-btn">Lost Items</button>
+        <button id="showFound" class="filter-btn">Found Items</button>
     </div>
 
-<script src="all.js"></script>
+    <!-- ITEMS SECTION -->
+    <section class="items-section" id="itemsSection">
+        <p class="placeholder-text">Click a button above to view items.</p>
+    </section>
+
+    <!-- FEEDBACK FORM -->
+    <section class="feedback-section">
+        <h2>Feedback</h2>
+        <p>How is this website helping you?</p>
+
+        <form id="feedbackForm">
+            <textarea placeholder="Write your feedback..." required></textarea>
+            <button type="submit" class="submit-btn">Submit Feedback</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Campus Lost & Found Management System</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const itemsSection = document.getElementById("itemsSection");
+
+        document.getElementById("showLost").onclick = () => {
+            itemsSection.innerHTML = `
+                <div class="empty-box">
+                    <h3>No Lost Items Available</h3>
+                    <p>Lost items will appear here when students report them.</p>
+                </div>
+            `;
+        };
+
+        document.getElementById("showFound").onclick = () => {
+            itemsSection.innerHTML = `
+                <div class="empty-box">
+                    <h3>No Found Items Available</h3>
+                    <p>Found items will appear here when students submit them.</p>
+                </div>
+            `;
+        };
+
+        // FEEDBACK FORM
+        document.getElementById("feedbackForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            alert("Thank you for your feedback!");
+            this.reset();
+        });
+    </script>
+
 </body>
+
 </html>
 
             
